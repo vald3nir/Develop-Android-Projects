@@ -1,0 +1,21 @@
+[submodule "toolkit"]
+	path = toolkit
+	url = https://github.com/vald3nir/Android-Toolkit
+[submodule "projects/appMyExams"]
+	path = projects/appMyExams
+	url = https://github.com/vald3nir/Android-My-Exams
+[submodule "projects/appShoppingList"]
+	path = projects/appShoppingList
+	url = https://github.com/vald3nir/App-Shopping-List
+[submodule "projects/appSmartHouse"]
+	path = projects/appSmartHouse
+	url = https://github.com/Smart-House-CICI/App-Android
+[submodule "projects/appEixoFinanceiro"]
+	path = projects/appEixoFinanceiro
+	url = https://github.com/vald3nir/App-Eixo-Financeiro.git
+[submodule "projects/appTemplate"]
+	path = projects/appTemplate
+	url = https://github.com/vald3nir/Apps-Android-Template.git
+[submodule "projects/appControleVeicular"]
+	path = projects/appControleVeicular
+	url = https://github.com/vald3nir/controle-veicular.git
