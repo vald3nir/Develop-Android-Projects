@@ -29,6 +29,7 @@ import com.vald3nir.toolkit.compose.designSystem.AppThemeViewModel
 import com.vald3nir.toolkit.compose.designSystem.DefaultThemeColors
 import com.vald3nir.toolkit.compose.designSystem.schema.ScreenColorSchema
 import com.vald3nir.toolkit.compose.templates.ToolkitBaseContainer
+import com.vald3nir.toolkit.compose.templates.ToolkitBaseLoadingScreen
 import com.vald3nir.toolkit.compose.templates.ToolkitEmptyStateScreen
 import com.vald3nir.toolkit.helpers.utils.orFalse
 import kotlinx.coroutines.launch
@@ -42,7 +43,7 @@ internal fun HomeScreenScope.HomeScreen() {
         mutableStateOf(appThemeViewModel.isDarkMode(context))
     }
 
-    var isLoading by remember { mutableStateOf(true) }
+    var isLoading by remember { mutableStateOf(false) }
     val snackBarHostState = remember { SnackbarHostState() }
     val searchQuery by viewModel.searchQuery.collectAsState()
     val shoppingLists by viewModel.filteredList.collectAsState()
@@ -58,21 +59,25 @@ internal fun HomeScreenScope.HomeScreen() {
     )
 
     AppTheme {
-        HomeContent(
-            lists = shoppingLists,
-            isDarkMode = isDarkMode,
-            colors = appThemeViewModel.currentTheme(context),
-            scope = this,
-            searchQuery = searchQuery,
-            onQueryChange = updateSearchQueryEvent,
-            userImageUrl = userPhotoUrl(),
-            onClickAddNewList = { redirectToCreateNewList() },
-            onChangeTheme = {
-                isDarkMode = !isDarkMode
-                appThemeViewModel.updateTheme(isDarkMode)
-            },
-            snackBarHostState = snackBarHostState
-        )
+        if (isLoading) {
+            ToolkitBaseLoadingScreen()
+        } else {
+            HomeContent(
+                lists = shoppingLists,
+                isDarkMode = isDarkMode,
+                colors = appThemeViewModel.currentTheme(context),
+                scope = this,
+                searchQuery = searchQuery,
+                onQueryChange = updateSearchQueryEvent,
+                userImageUrl = userPhotoUrl(),
+                onClickAddNewList = { redirectToCreateNewList() },
+                onChangeTheme = {
+                    isDarkMode = !isDarkMode
+                    appThemeViewModel.updateTheme(isDarkMode)
+                },
+                snackBarHostState = snackBarHostState
+            )
+        }
     }
 }
 
@@ -184,11 +189,8 @@ private fun HomeMenuComponent(
 @Preview(showBackground = true, backgroundColor = 0xFF808080)
 @Composable
 private fun Preview() {
-    var lists = MockShoppingListDTO.lists()
-    lists = emptyList()
     HomeContent(
-        lists = lists,
-//        colors = DefaultThemeColors().lightColors,
+        lists = MockShoppingListDTO.lists(),
         colors = DefaultThemeColors().darkColors,
     )
 }

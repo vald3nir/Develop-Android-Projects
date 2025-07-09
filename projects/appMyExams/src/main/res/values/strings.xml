@@ -1,0 +1,64 @@
+<resources>
+    <string name="app_name">Meus Exames</string>
+
+    <!-- Actions -->
+    <string name="loading">Carregando</string>
+    <string name="logout">Sair</string>
+    <string name="login">Login</string>
+    <string name="insert">Inserir</string>
+    <string name="delete">Remover</string>
+    <string name="edit">Editar</string>
+    <string name="update">Atualizar</string>
+    <string name="btn_continue">Continuar</string>
+
+    <!-- Screens -->
+    <string name="edit_profile_title">Editar Perfil</string>
+    <string name="edit_profile_description">Preencha os campos abaixo para atualizar seu perfil. As informações fornecidas são essenciais para a validação adequada dos exames.</string>
+    <string name="select_laboratory">Seleção de laboratório</string>
+    <string name="select_laboratory_description">Antes de cadastrar um novo exame, informe o nome do laboratório onde a coleta foi feita.</string>
+    <string name="edit_laboratory_description">Informe o nome do laboratório onde a coleta foi feita.</string>
+    <string name="select_exam_date">Seleção de data do exame</string>
+    <string name="select_exam_date_description">Selecione a data que foi realizado o exame.</string>
+    <string name="edit_exam_date">Editar data</string>
+    <string name="insert_new_exam">Inserir Novo Exame</string>
+    <string name="new_exam">Novo Exame</string>
+    <string name="exam_history">Histórico de Exames</string>
+    <string name="date">Data</string>
+    <string name="exam_detail">Detalhes do exame</string>
+    <string name="update_exam">Atualizar Exame</string>
+    <string name="status_normal">Normal</string>
+    <string name="status_altered">Alterações: %1$d</string>
+    <string name="selected_date_">Data selecionada: %1$s</string>
+    <string name="select_date">Selecionar data</string>
+    <string name="birthday_date_">Data de nascimento:</string>
+    <string name="gender_">Gênero:</string>
+
+    <!-- Exam Fields -->
+    <string name="lab_">Laboratório:</string>
+    <string name="exam_date_">Data do exame:</string>
+    <string name="total_cholesterol">Colesterol Total</string>
+    <string name="hdl_d">HDL-D</string>
+    <string name="no_hdl">Não-HDL</string>
+    <string name="ldl">LDL</string>
+    <string name="triglycerides">Triglicérides</string>
+    <string name="uric_acid">Ácido Úrico</string>
+
+    <!-- Messages -->
+    <string name="exams_not_found_description">Você ainda não tem exames cadastrados.\n\nPara inserir um novo exame basta apertar o botão abaixo.</string>
+    <string name="edit_exam_detail">Preencha os campos abaixo para atualizar os resultados do seu exame de sangue."</string>
+    <string name="create_exam_detail">Preencha os campos abaixo para incluir os resultados do seu exame de sangue."</string>
+    <string name="warning_date_empty">Você deve informar uma data valida!</string>
+    <string name="message_insert_exam">Exame Adicionado com sucesso</string>
+    <string name="message_exam_updated">Exame atualizado com sucesso</string>
+    <string name="message_exam_deleted">O exame foi removido</string>
+
+    <!-- Edit exam menu -->
+    <string name="edit_exam_lab">Editar laboratório</string>
+    <string name="edit_exam_fields">Editar exame</string>
+    <string name="delete_exam">Apagar exame</string>
+
+    <!-- Dialog -->
+    <string name="dialog_delete_exam_message">Deseja remover este exame?</string>
+    <string name="dialog_btn_confirm">Sim</string>
+    <string name="dialog_btn_cancel">Não</string>
+</resources>
